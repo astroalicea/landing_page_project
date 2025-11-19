@@ -9,30 +9,40 @@ body{
     background-color: #1f2937;
     color: #f9faf8;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
     font-size: 24px;
+    height: 5%;
+    padding: 30px 150px;
 
 }
 
 a{
     text-decoration: none;
     color: #f9faf8;
-    font-size: 24px;
+    font-size: 18px;
+    font-weight: 100;
 
 }
 ul {
     display: flex;
     list-style: none;
-    gap: 10px;
+    gap: 20px;
     
 }
 .hero{
     background-color: #1f2937;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     padding: 100px;
+    height: 20%;
 
+}
+.hero .left {
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .main{
@@ -67,7 +77,10 @@ button{
 .container{
     display: flex;
     padding: 100px;
-    justify-content: space-evenly;
+    justify-content: center;
+    gap: 50px;
+    
+    
     
 }
 
@@ -82,20 +95,74 @@ button{
     
 }
 .products{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
+    text-align: center;
     align-content: center;
     
-    
-    
+}
+.pics{
+   border-radius: 12px;
+border: 3px solid #3882f6;
+width: 150px;
+height: 150px;
+object-fit: cover;
+
 }
 
 .description{
+    margin-top: 10px;
+    width: 200px;
+
    
 }
 
-.quote{
+.third{
     background-color: #e5e7eb;
-    
+    height: 400px;
+    text-align: center;
+    padding-top: 200px;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+
+}
+
+.someone{
+    font-weight: 900;
+    font-size: 20px;
+    margin-left: 700px;
+}
+.quote{
+    width: 1000px;
+    margin: auto;
+}
+.call{
+    background-color: #3882f6;
+    width: 70%;
+    margin: 100px auto;
+    display: flex;
+    color: #f9faf8;
+    padding: 50px;
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.call button{
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 10px 30px;
+}
+
+.action{
+    font-weight: 900;
+}
+
+.blah{
+    font-weight: 100;
+}
+.footer{
+    background-color: #1f2937;
+    color: #f9faf8;
+    padding: 20px;
+    text-align: center;
 }
